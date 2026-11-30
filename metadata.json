@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra AI",
+  "description": "AI-powered smart agriculture platform empowering farmers to grow smarter and harvest better with soil analysis, weather intelligence, and personalized crop advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
